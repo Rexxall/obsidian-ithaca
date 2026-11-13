@@ -821,6 +821,8 @@ body.is-mobile .markdown-preview-view.ih-card .markdown-preview-sizer { margin: 
 .markdown-rendered .callout[data-callout="photos"] .callout-content > ul > li:only-child { flex-basis: 420px; transform: rotate(calc(-1.2deg * var(--ith-tilt))); }
 .markdown-rendered .callout[data-callout="photos"] li .internal-embed { display: block; margin: 0; }
 .markdown-rendered .callout[data-callout="photos"] li img { display: block; width: 100%; max-width: none; aspect-ratio: 4 / 3; object-fit: cover; margin: 0 0 6px; border-radius: 0; box-shadow: none; }
+/* YouTube hqdefault/hqN thumbnails are 4:3 with the 16:9 frame letterboxed inside: crop the black bars. */
+.markdown-rendered .callout[data-callout="photos"] li img[src*="ytimg.com/vi/"] { aspect-ratio: 16 / 9; }
 .markdown-rendered .callout[data-callout="photos"] li a.external-link::after { content: none; }
 .markdown-rendered .callout[data-callout="photos"] li a { color: inherit; background: none; }
 
