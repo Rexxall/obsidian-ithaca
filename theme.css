@@ -456,7 +456,7 @@ body.ith-sign .markdown-preview-view .markdown-preview-sizer::after { content: v
    5. Callouts: paper slips
    ===================================================================== */
 .markdown-rendered .callout { --callout-color: 0, 0, 0; border: 0; border-radius: 2px; background: var(--ith-slip); color: var(--ith-slipink); padding: 14px 18px 12px; margin: 1.4em 4px 1.4em 10px; position: relative; box-shadow: 0 8px 22px rgb(0 0 0 / .22); mix-blend-mode: normal; }
-.markdown-rendered .callout .callout-title { padding: 0; margin-bottom: 4px; color: inherit; }
+.markdown-rendered .callout .callout-title { padding: 0; margin-bottom: 4px; color: inherit; align-items: center; }
 .markdown-rendered .callout .callout-icon { display: none; }
 .markdown-rendered .callout .callout-title-inner { font: 400 11px/1.6 var(--ith-label); letter-spacing: .24em; text-transform: uppercase; color: #5d5a55; }
 .markdown-rendered .callout .callout-content { font-size: .95em; line-height: 1.7; }
