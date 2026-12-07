@@ -4,7 +4,19 @@
 
 **Your vault, kept like a paper notebook.**
 
-[![Add to Obsidian](https://img.shields.io/badge/Add%20to-Obsidian-b3261e?style=for-the-badge&logo=obsidian&logoColor=white)](https://community.obsidian.md/themes/ithaca)
+[![Download theme.css](https://img.shields.io/badge/Download-theme.css-b3261e?style=for-the-badge&logo=obsidian&logoColor=white)](https://github.com/Rexxall/obsidian-ithaca/releases/latest) &nbsp; [English](#english) · [中文](#中文) · [日本語](#日本語)
+
+**Try it in a minute.** Put `theme.css` and `manifest.json` from the [latest release](https://github.com/Rexxall/obsidian-ithaca/releases/latest) in `.obsidian/themes/Ithaca/`, pick Ithaca in Settings → Appearance → Themes, then paste this into a new note and switch to reading view:
+
+```markdown
+The morning went to reading. The few words worth keeping get <span class="ih-circ">a red-pen ring</span>.<span class="ih-mg">Margin note: it sits beside this paragraph when the pane is wide.</span>
+
+> [!quote]
+> A quote becomes a slip of paper taped onto the page.
+
+> [!warning]
+> A warning is a strip of black paper.
+```
 
 A paper notebook has a few habits no app copies: a red pen for the words that matter, slips taped in, a note squeezed into the margin. Ithaca brings those habits into Obsidian. The whole window is one sheet of paper, with no panel frames and no tab chrome.
 
@@ -36,13 +48,11 @@ A paper notebook has a few habits no app copies: a red pen for the words that ma
 
 ![A note written in Chinese](docs/cjk.png)
 
-**As fast as the default theme.** No `:has()` selectors and a single `!important`. On Obsidian 1.15, the median note opened in 17.7–19.3 ms with Ithaca and 18.0–18.6 ms with the default theme (120 opens each), with no long tasks.
+**About as fast as the default theme.** No `:has()` selectors and a single `!important`. On Obsidian 1.15, notes opened in a median of 17.7 and 19.3 ms with Ithaca and 18.0 and 18.6 ms with the default theme, with no long tasks ([how it was measured](#performance)).
 
 **Fits a phone.** At 390 px the slips, photos and timeline reflow into one column, and margin notes drop back into the text.
 
 <img src="docs/mobile.png" alt="Ithaca at phone width" width="300">
-
-[English](#english) · [中文](#中文) · [日本語](#日本語)
 
 ---
 
