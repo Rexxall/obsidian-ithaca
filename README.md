@@ -9,7 +9,8 @@
 **Try it in a minute.** Put `theme.css` and `manifest.json` from the [latest release](https://github.com/Rexxall/obsidian-ithaca/releases/latest) in `.obsidian/themes/Ithaca/`, pick Ithaca in Settings → Appearance → Themes, then paste this into a new note and switch to reading view:
 
 ```markdown
-The morning went to reading. The few words worth keeping get <span class="ih-circ">a red-pen ring</span>.<span class="ih-mg">Margin note: it sits beside this paragraph when the pane is wide.</span>
+The few words worth keeping get <span class="ih-circ">a red-pen ring</span>.
+<span class="ih-mg">Margin note: beside this paragraph when the pane is wide.</span>
 
 > [!quote]
 > A quote becomes a slip of paper taped onto the page.
